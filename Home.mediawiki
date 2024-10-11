@@ -2,4 +2,8 @@
 
 L'impressionnisme est un mouvement artistique né en France au XIXe siècle, il a totalement changé la manière de représenter la réalité. Autrefois, les peintres essayaient de reproduire la réalité de façon très réaliste, en se concentrant sur chaque détail. Mais avec l'arrivée de l'impressionnisme, tout a changé. Les artistes se sont mis à privilégier les émotions et les impressions qu'une scène pouvait susciter, plutôt que de se concentrer sur la précision.
 
-{{filepath:https://github.com/POGHOSSIAN-Mariam-123456a/wikipage/blob/main/soleil_levant.jpg}}
+Voici un tableau emblématique de ce mouvement artistique, qui illustre l'importance de la lumière et des couleurs vibrantes, capturées en un instant:
+
+[[https://github.com/POGHOSSIAN-Mariam-123456a/wikipage/blob/main/soleil_levant.jpg|legend]]
+
+''Impression, soleil levant de Claude Monet''
