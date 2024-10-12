@@ -4,7 +4,7 @@ L'impressionnisme est un mouvement artistique né en France au XIXe siècle, il 
 
 Voici un tableau emblématique de ce mouvement artistique, qui illustre l'importance de la lumière et des couleurs vibrantes, capturées en un instant:
 
-[[https://github.com/POGHOSSIAN-Mariam-123456a/wikipage/blob/main/soleil_levant.jpg|legend]]
+[[https://github.com/POGHOSSIAN-Mariam-123456a/wikipage/blob/main/soleil_levant.jpg]]
 
 ''Impression, soleil levant de Claude Monet''
 
@@ -12,6 +12,9 @@ Voici un tableau emblématique de ce mouvement artistique, qui illustre l'import
 
 * '''Claude monet'''
 
-Claude Monet est l’un des pionniers de l’impressionnisme, est connu pour sa manière unique de capturer la lumière et les paysages. Il peignait souvent en plein air pour saisir des moments précis de la journée. Le tableau présenté plus haut fait également partie de ses œuvres, Enfin voici un autre tableau marquant, "Les Coquelicots" peint en en 1873.
+Claude Monet est l’un des pionniers de l’impressionnisme, est connu pour sa manière unique de capturer la lumière et les paysages. Il peignait souvent en plein air pour saisir des moments précis de la journée. Le tableau présenté plus haut fait également partie de ses œuvres. Enfin, voici également un autre de ses tableaux les plus connus.
 
+[[https://github.com/POGHOSSIAN-Mariam-123456a/wikipage/blob/main/coquelicot-1.jpg]]
+
+'' Les Coquelicots, Claude Monet ''
 
