@@ -29,9 +29,9 @@ Claude Monet est l’un des pionniers de l’impressionnisme, est connu pour sa 
 
 * '''Pierre Auguste Renoir'''
 
-Pierre-Auguste Renoir, est également un acteur majeur de l'impressionnisme, il est surtout connu pour ses représentations de la vie parisienne et pour ses portraits lumineux. Contrairement a d'autres artiste, Renoir aime dessiner des scenes de fete et de joie, tandis que les autres peintres ne se concentraient que sur la nature.
+Pierre-Auguste Renoir, est également un acteur majeur de l'impressionnisme, il est surtout connu pour ses représentations de la vie parisienne et pour ses portraits lumineux. Contrairement aux autres artistes, Renoir aime dessiner des scènes de fête et de joie, tandis que les autres peintres ne se concentraient que sur la nature.
 
-Voici "Les Jardins de Montmartre", un tableau où Renoir peint une scène calme avec des personnes qui se balade dans un jardin parisien.
+Voici "Les Jardins de Montmartre", un tableau où Renoir peint une scène calme avec des personnes qui se baladent dans un jardin parisien.
 
 [[https://github.com/POGHOSSIAN-Mariam-123456a/wikipage/blob/main/jardin-montmartre-PAR.jpg]]
 
@@ -41,7 +41,7 @@ Voici "Les Jardins de Montmartre", un tableau où Renoir peint une scène calme 
 
 * '''Alfred Sisley'''
 
-Alfred Sisley est également un peintre de ce mouvement artistique, bien qu'il soit moins connu que les artistes précedement mentionné. Les peintures de Sisley se distingue par ses paysages ruraux, calme et naturels.
+Alfred Sisley est également un peintre de ce mouvement artistique, bien qu'il soit moins connu que les artistes précédemment mentionnés. Les peintures de Sisley se distinguent par ses paysages ruraux, calmes et naturels.
 
 Voici son tableau "Pont et Moulin de Moret en été", où il représente une scène paisible de la campagne.
 
